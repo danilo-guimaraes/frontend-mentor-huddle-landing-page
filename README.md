@@ -11,7 +11,7 @@
 ---
 ### Screenshot
 
-![Blog Preview Card Solution](design/desktop-preview.jpg)
+![Blog Preview Card Solution](preview.jpg)
 
 ---
 
