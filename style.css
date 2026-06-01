@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400&family=Poppins:wght@400;600&display=swap');
+
+:root {
+    /* Cores Primárias */
+    --color-purple-700: hsl(257, 40%, 49%);
+    --color-magenta-400: hsl(300, 69%, 71%);
+
+    /* Tipografia */
+    --font-family-heading: 'Poppins', sans-serif;
+    --font-family-body: 'Open Sans', sans-serif;
+
+    --font-weight-regular: 400;
+    --font-weight-bold: 600;
+
+    --font-size-body: 16px;
+    /* Tamanho padrão de base confortável */
+}
+
+/* RESET GLOBAL: Limpa as margens padrão e evita bugs de tamanho */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* O PAI DO SITE INTEIRO: Prepara o fundo e centraliza o conteúdo */
+body {
+    min-height: 100vh;
+    /* Ocupa no mínimo a tela inteira */
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-regular);
+    background-color: var(--color-purple-700);
+    /* Define o fundo roxo padrão */
+    color: #ffffff;
+    /* Geralmente o texto desse desafio é branco para dar contraste */
+
+    /* Ativa o Flexbox para centralizar o contêiner do site no meio do monitor */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: auto 16px;
+    flex-direction: column;
+    /* Margem de segurança para o conteúdo não colar na tela */
+}
+
+/* Configuração padrão para todos os títulos */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-family-heading);
+    font-weight: var(--font-weight-bold);
+}
+
+.attribution {
+    display: flex;
+    font-size: 0.6875rem;
+    padding: 50px 0;
+    max-width: 10px;
+    gap: 30px;
+    font-size: 20px;
+    justify-content: center;
+}
+
+a {
+
+    color: white;
+    border-radius: 99%;
+    border: 1px solid white;
+    padding: 5px;
+    flex: 1;
+}
+
+a:hover {
+    cursor: pointer;
+    color: var(--color-magenta-400);
+    border: 1px solid var(--color-magenta-400);
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1440px;
+    padding: 24px 24px;
+    margin: 0 auto;
+    text-align: center;
+
+
+
+}
+
+.itens {
+    gap: 20px;
+    flex: 1;
+    font-size: 13px;
+
+    p {
+        font-size: 18px;
+    }
+}
+
+.imagem {
+    gap: 70px;
+    flex: 1;
+    background: url(images/bg-mobile.svg) no-repeat;
+    background-size: cover;
+
+}
+
+.img1 {
+    max-width: 150px;
+
+}
+
+button {
+    width: 100%;
+    /* Faz o botão ocupar a largura da caixinha de texto no celular */
+    max-width: 180px;
+    /* Trava de segurança: impede o botão de virar uma linha gigante na tela */
+
+    /* O SEGREDO DO CORPO: Padding controla a altura e largura interna */
+    padding: 18px 40px;
+
+    border-radius: 25px;
+    /* Deixa as pontas bem arredondadas como no design */
+    border: none;
+    background-color: #ffffff;
+    /* Fundo branco padrão */
+    color: var(--color-purple-700);
+    /* Texto roxo */
+    font-weight: var(--font-weight-bold);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    /* Sombra leve para dar efeito de clique */
+    cursor: pointer;
+
+
+    /* Centraliza o próprio botão na tela do celular, já que o main é flex column */
+    margin: 0 auto;
+}
+
+button:hover {
+    background-color: var(--color-magenta-400);
+    color: white;
+    font-size: 15px;
+}
+
+@media screen and (min-width:1000px) {
+
+    body {
+        flex-direction: row;
+        max-width: 1440px;
+        margin: auto;
+        background: var(--color-purple-700) url(images/bg-desktop.svg) no-repeat left center;
+        background-size: contain;
+
+
+
+    }
+
+    .container {
+        justify-content: center;
+        text-align: start;
+
+
+    }
+
+    .itens {
+        font-size: 20px;
+
+    }
+
+    .attribution {
+        margin-top: auto;
+
+    }
+
+    button {
+        margin: 0 0;
+
+    }
+
+    .imagem {
+        background: none;
+
+    }
+
+    .img1 {
+        max-width: 250px;
+
+    }
+
+    button:hover {
+        background-color: var(--color-magenta-400);
+        color: white;
+        font-size: 15px;
+    }
+}
